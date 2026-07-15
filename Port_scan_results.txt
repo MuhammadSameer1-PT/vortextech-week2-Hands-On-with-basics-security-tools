@@ -1,0 +1,31 @@
+Nmap Port Scan Results
+
+Target 1: localhost (127.0.0.1)
+
+Result:
+All 1000 scanned TCP ports were closed.
+No open ports were detected.
+
+Observation:
+• No network services were listening on the scanned TCP ports.
+• Closed ports reduce the attack surface because they do not accept incoming connections.
+
+--------------------------------------------------------
+
+Target 2: 192.168.219.130
+
+Result:
+All 1000 scanned TCP ports were filtered.
+No open ports were detected.
+
+Observation:
+• Filtered ports indicate that a firewall or security mechanism is blocking or ignoring scan requests.
+• No publicly accessible services were identified during the scan.
+• Firewalls help protect systems by preventing unauthorized access to network services.
+
+--------------------------------------------------------
+
+Security Reflection
+
+The scan did not detect any open TCP ports on the tested targets. This reduces the risk of unauthorized remote access because there are no exposed network services responding to the scan. Using firewalls, disabling unnecessary services, and regularly monitoring open ports are important security practices that help minimize potential attack vectors.
+                                                                                                            
